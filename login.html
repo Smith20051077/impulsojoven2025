@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Impulso Joven</title>
+  <link rel="stylesheet" href="impulso.css">
+  <script defer src="script-login.js"></script>
+  <link rel="icon" href="impulso.webp">
+  <style>
+    body {
+      background: radial-gradient(circle at top right, #00b4d8, #0077ff, #001f3f);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      animation: fadeIn 1s ease-in-out;
+      font-family: "Poppins", sans-serif;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .login-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      padding: 2.5rem 3rem;
+      border-radius: 25px;
+      box-shadow: 0 0 20px rgba(0, 183, 255, 0.5);
+      text-align: center;
+      width: 90%;
+      max-width: 400px;
+      color: white;
+      animation: slideUp 1s ease-out;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      color: #ffffff;
+      margin-bottom: 1.5rem;
+      text-shadow: 0 0 10px #00b4d8;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      font-size: 1rem;
+      background: rgba(255,255,255,0.15);
+      color: white;
+      box-shadow: inset 0 0 10px rgba(0,183,255,0.3);
+      transition: all 0.3s ease;
+    }
+
+    input::placeholder {
+      color: #ddd;
+    }
+
+    input:focus {
+      box-shadow: 0 0 15px #00b4d8;
+      background: rgba(255,255,255,0.25);
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 25px;
+      background: linear-gradient(135deg, #00b4d8, #0077ff);
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      color: white;
+      font-weight: bold;
+      letter-spacing: 1px;
+      box-shadow: 0 0 15px rgba(0,183,255,0.7);
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(0,183,255,1);
+    }
+
+    p {
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: #dfefff;
+    }
+
+    @media (max-width: 480px) {
+      .login-card {
+        padding: 2rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="login-card">
+    <h2>Bienvenido a Impulso Joven</h2>
+    <form id="login-form">
+      <input type="text" id="usuario" placeholder="Usuario" required>
+      <input type="password" id="clave" placeholder="Contraseña" required>
+      <button type="submit">Iniciar Sesión</button>
+    </form>
+    <p>© 2025 Impulso Joven</p>
+  </div>
+</body>
+</html>
